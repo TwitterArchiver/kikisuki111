@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025852742707945473",
+    "conversation_id": "2117606421760221290",
+    "created_at": "2026-11-12T10:18:13.000Z",
+    "display_text_range": [
+      12,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T11:18:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120823472742113550"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1512423578154651648",
+          "start": 0,
+          "username": "Jucien_Lin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120823472742113550",
+    "in_reply_to_user_id": "1512423578154651648",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117606421760221290",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jucien_Lin dd我让我我朋友加了喵 我vx封掉了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2117606411865825280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWM_z-FaIAAwVOC.jpg",
+        "width": 1608
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025852742707945473",
+        "conversation_id": "2117606421760221290",
+        "created_at": "2026-11-12T10:18:13.000Z",
+        "display_text_range": [
+          12,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:18:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120823472742113550"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1512423578154651648",
+              "start": 0,
+              "username": "Jucien_Lin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120823472742113550",
+        "in_reply_to_user_id": "1512423578154651648",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117606421760221290",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jucien_Lin dd我让我我朋友加了喵 我vx封掉了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117606411865825280"
+          ]
+        },
+        "author_id": "1512423578154651648",
+        "conversation_id": "2117606421760221290",
+        "created_at": "2026-11-03T13:14:48.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T14:14:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117606421760221290"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/k3GXr5RkeO",
+              "end": 92,
+              "expanded_url": "https://x.com/Jucien_Lin/status/2117606421760221290/photo/1",
+              "media_key": "3_2117606411865825280",
+              "start": 69,
+              "url": "https://t.co/k3GXr5RkeO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117606421760221290",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117606411865825280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 891,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "本人是好人骗人jprw好吧 🌽最低20现货最低25  🍊普最低48现货最低55 最近可以招一下代理然后还有各种隐藏小渠道开放喵 vx联系 https://t.co/k3GXr5RkeO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T08:38:36.000Z",
+        "description": "＝キキkiki👾｜负能自拍堆积处｜是一只外星幽灵｜病み垢｜片目界隈｜オタク｜中文、English、日本語🆗｜wlw｜私信开放直fo欢迎🫶🏻｜🚬🍺💊🩸｜分身@kikiii00000",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 89,
+                "start": 77,
+                "username": "kikiii00000"
+              }
+            ]
+          }
+        },
+        "id": "2025852742707945473",
+        "is_identity_verified": false,
+        "location": "外星",
+        "most_recent_tweet_id": "2120823472742113550",
+        "name": "在变成幽灵的第100个晚上",
+        "pinned_tweet_id": "2090195762303087033",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025852742707945473/1771857062",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025853163421716480/yxRHQXzf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 733,
+          "following_count": 492,
+          "like_count": 1547,
+          "listed_count": 0,
+          "media_count": 115,
+          "tweet_count": 1052
+        },
+        "url": "",
+        "username": "kikisuki111",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-08T13:34:20.000Z",
+        "description": "混乱无意识二次oder",
+        "id": "1512423578154651648",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120467301577511299",
+        "name": "code097｜pr80愈美片有售",
+        "pinned_tweet_id": "2120467301577511299",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1512423578154651648/1751367994",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070743523763064832/oYUzWOTr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 295,
+          "following_count": 32,
+          "like_count": 32,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 91
+        },
+        "url": "",
+        "username": "Jucien_Lin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

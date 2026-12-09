@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025852742707945473",
+    "conversation_id": "2120906000601645447",
+    "created_at": "2026-11-12T15:46:09.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T16:46:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120906000601645447"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1886427790477828096",
+          "start": 3,
+          "username": "uKxl4JVH4733738"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120906000601645447",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 36
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120811193338368148",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @uKxl4JVH4733738: しにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしに…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025852742707945473",
+        "conversation_id": "2120906000601645447",
+        "created_at": "2026-11-12T15:46:09.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T16:46:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120906000601645447"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1886427790477828096",
+              "start": 3,
+              "username": "uKxl4JVH4733738"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120906000601645447",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 36
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120811193338368148",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @uKxl4JVH4733738: しにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしに…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886427790477828096",
+        "conversation_id": "2120811193338368148",
+        "created_at": "2026-11-12T09:29:25.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T10:29:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120811193338368148"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120811193338368148",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1745,
+          "like_count": 109,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "しにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたいしにたい"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T08:38:36.000Z",
+        "description": "＝キキkiki👾｜负能自拍堆积处｜是一只外星幽灵｜病み垢｜片目界隈｜オタク｜中文、English、日本語🆗｜wlw｜私信开放直fo欢迎🫶🏻｜🚬🍺💊🩸｜分身@kikiii00000",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 89,
+                "start": 77,
+                "username": "kikiii00000"
+              }
+            ]
+          }
+        },
+        "id": "2025852742707945473",
+        "is_identity_verified": false,
+        "location": "外星",
+        "most_recent_tweet_id": "2120906000601645447",
+        "name": "在变成幽灵的第100个晚上",
+        "pinned_tweet_id": "2090195762303087033",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025852742707945473/1771857062",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025853163421716480/yxRHQXzf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 732,
+          "following_count": 492,
+          "like_count": 1550,
+          "listed_count": 0,
+          "media_count": 115,
+          "tweet_count": 1058
+        },
+        "url": "",
+        "username": "kikisuki111",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-03T14:53:49.000Z",
+        "description": "",
+        "id": "1886427790477828096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120811193338368148",
+        "name": "ゆうと",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089372538795417601/WsnxKS_u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 6,
+          "like_count": 7037,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 80
+        },
+        "url": "",
+        "username": "uKxl4JVH4733738",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
