@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025852742707945473",
+    "conversation_id": "2132968214309310686",
+    "created_at": "2026-12-15T22:37:05.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T23:37:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132968214309310686"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1907823299108978688",
+          "start": 3,
+          "username": "Nazi0114514"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132968214309310686",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 135
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123159145176355121",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nazi0114514: 我的接受能力很强，你可以卖逼，可以吸毒吸到呕吐，自残坐牢杀过人都没事，只要你爱我，你可以虐待我，在我身上留下痕迹，可是你不能骗我，我会弄死你"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025852742707945473",
+        "conversation_id": "2132968214309310686",
+        "created_at": "2026-12-15T22:37:05.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T23:37:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132968214309310686"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1907823299108978688",
+              "start": 3,
+              "username": "Nazi0114514"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132968214309310686",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 135
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123159145176355121",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nazi0114514: 我的接受能力很强，你可以卖逼，可以吸毒吸到呕吐，自残坐牢杀过人都没事，只要你爱我，你可以虐待我，在我身上留下痕迹，可是你不能骗我，我会弄死你"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1907823299108978688",
+        "conversation_id": "2123159145176355121",
+        "created_at": "2026-11-18T20:59:21.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T21:59:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123159145176355121"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123159145176355121",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 30091,
+          "like_count": 720,
+          "quote_count": 17,
+          "reply_count": 8,
+          "retweet_count": 135
+        },
+        "reply_settings": "everyone",
+        "text": "我的接受能力很强，你可以卖逼，可以吸毒吸到呕吐，自残坐牢杀过人都没事，只要你爱我，你可以虐待我，在我身上留下痕迹，可是你不能骗我，我会弄死你"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T08:38:36.000Z",
+        "description": "＝キキkiki👾｜负能自拍堆积处｜是一只外星幽灵｜病み垢｜片目界隈｜オタク｜中文、English、日本語🆗｜wlw｜私信开放直fo欢迎🫶🏻｜🚬🍺💊🩸｜🚪52｜分身@kikiii00000",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 93,
+                "start": 81,
+                "username": "kikiii00000"
+              }
+            ]
+          }
+        },
+        "id": "2025852742707945473",
+        "is_identity_verified": false,
+        "location": "外星",
+        "most_recent_tweet_id": "2132968214309310686",
+        "name": "在变成幽灵的第100个晚上",
+        "pinned_tweet_id": "2090195762303087033",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025852742707945473/1771857062",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025853163421716480/yxRHQXzf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 809,
+          "following_count": 484,
+          "like_count": 1550,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 1094
+        },
+        "url": "",
+        "username": "kikisuki111",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-03T15:52:17.000Z",
+        "description": "你",
+        "id": "1907823299108978688",
+        "is_identity_verified": false,
+        "location": "🕳️🐀",
+        "most_recent_tweet_id": "2132803161677308192",
+        "name": "鼠儿乖",
+        "pinned_tweet_id": "2105550300568523026",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1907823299108978688/1793672495",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099959334205841408/am5nx4ot_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 655,
+          "following_count": 130,
+          "like_count": 223,
+          "listed_count": 1,
+          "media_count": 18,
+          "tweet_count": 97
+        },
+        "url": "",
+        "username": "Nazi0114514",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

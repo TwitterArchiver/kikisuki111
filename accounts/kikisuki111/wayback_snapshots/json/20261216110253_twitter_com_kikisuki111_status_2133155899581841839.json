@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133155857701728256",
+        "3_2133155857622077440",
+        "3_2133155857617891328",
+        "3_2133155857668124672"
+      ]
+    },
+    "author_id": "2025852742707945473",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2133155899581841839",
+    "created_at": "2026-12-16T11:02:53.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T12:02:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133155899581841839"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/i9xecrjrFr",
+          "end": 30,
+          "expanded_url": "https://x.com/kikisuki111/status/2133155899581841839/photo/1",
+          "media_key": "3_2133155857701728256",
+          "start": 7,
+          "url": "https://t.co/i9xecrjrFr"
+        },
+        {
+          "display_url": "pic.x.com/i9xecrjrFr",
+          "end": 30,
+          "expanded_url": "https://x.com/kikisuki111/status/2133155899581841839/photo/2",
+          "media_key": "3_2133155857622077440",
+          "start": 7,
+          "url": "https://t.co/i9xecrjrFr"
+        },
+        {
+          "display_url": "pic.x.com/i9xecrjrFr",
+          "end": 30,
+          "expanded_url": "https://x.com/kikisuki111/status/2133155899581841839/photo/3",
+          "media_key": "3_2133155857617891328",
+          "start": 7,
+          "url": "https://t.co/i9xecrjrFr"
+        },
+        {
+          "display_url": "pic.x.com/i9xecrjrFr",
+          "end": 30,
+          "expanded_url": "https://x.com/kikisuki111/status/2133155899581841839/photo/4",
+          "media_key": "3_2133155857668124672",
+          "start": 7,
+          "url": "https://t.co/i9xecrjrFr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133155899581841839",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2133155857701728256"
+      },
+      {
+        "media_key": "3_2133155857622077440"
+      },
+      {
+        "media_key": "3_2133155857617891328"
+      },
+      {
+        "media_key": "3_2133155857668124672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "能不能依赖我 https://t.co/i9xecrjrFr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1586,
+        "media_key": "3_2133155857701728256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZp981za8AAzQhY.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1963,
+        "media_key": "3_2133155857622077440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZp981gbkAAK91h.jpg",
+        "width": 1581
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133155857617891328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZp981fbsAAGM86.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2133155857668124672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZp981raMAAOlSP.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133155857701728256",
+            "3_2133155857622077440",
+            "3_2133155857617891328",
+            "3_2133155857668124672"
+          ]
+        },
+        "author_id": "2025852742707945473",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2133155899581841839",
+        "created_at": "2026-12-16T11:02:53.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T12:02:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133155899581841839"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/i9xecrjrFr",
+              "end": 30,
+              "expanded_url": "https://x.com/kikisuki111/status/2133155899581841839/photo/1",
+              "media_key": "3_2133155857701728256",
+              "start": 7,
+              "url": "https://t.co/i9xecrjrFr"
+            },
+            {
+              "display_url": "pic.x.com/i9xecrjrFr",
+              "end": 30,
+              "expanded_url": "https://x.com/kikisuki111/status/2133155899581841839/photo/2",
+              "media_key": "3_2133155857622077440",
+              "start": 7,
+              "url": "https://t.co/i9xecrjrFr"
+            },
+            {
+              "display_url": "pic.x.com/i9xecrjrFr",
+              "end": 30,
+              "expanded_url": "https://x.com/kikisuki111/status/2133155899581841839/photo/3",
+              "media_key": "3_2133155857617891328",
+              "start": 7,
+              "url": "https://t.co/i9xecrjrFr"
+            },
+            {
+              "display_url": "pic.x.com/i9xecrjrFr",
+              "end": 30,
+              "expanded_url": "https://x.com/kikisuki111/status/2133155899581841839/photo/4",
+              "media_key": "3_2133155857668124672",
+              "start": 7,
+              "url": "https://t.co/i9xecrjrFr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133155899581841839",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133155857701728256"
+          },
+          {
+            "media_key": "3_2133155857622077440"
+          },
+          {
+            "media_key": "3_2133155857617891328"
+          },
+          {
+            "media_key": "3_2133155857668124672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "能不能依赖我 https://t.co/i9xecrjrFr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T08:38:36.000Z",
+        "description": "＝キキkiki👾｜负能自拍堆积处｜是一只外星幽灵｜病み垢｜片目界隈｜オタク｜中文、English、日本語🆗｜wlw｜私信开放直fo欢迎🫶🏻｜🚬🍺💊🩸｜🚪52｜分身@kikiii00000",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 93,
+                "start": 81,
+                "username": "kikiii00000"
+              }
+            ]
+          }
+        },
+        "id": "2025852742707945473",
+        "is_identity_verified": false,
+        "location": "外星",
+        "most_recent_tweet_id": "2133155899581841839",
+        "name": "在变成幽灵的第100个晚上",
+        "pinned_tweet_id": "2090195762303087033",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025852742707945473/1771857062",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025853163421716480/yxRHQXzf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 809,
+          "following_count": 484,
+          "like_count": 1550,
+          "listed_count": 0,
+          "media_count": 123,
+          "tweet_count": 1095
+        },
+        "url": "",
+        "username": "kikisuki111",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
